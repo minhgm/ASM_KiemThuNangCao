@@ -26,7 +26,7 @@ jobs:
       - name: Build solution
         run: msbuild DuAnMau.sln /p:Configuration=Release
 
-      # Nếu bạn có project Unit Test (.NET Framework), chạy thêm phần này:
+      # Nếu có project Unit Test (.NET Framework), chạy thêm phần này:
       - name: Run tests (if any)
         run: |
           vstest.console.exe "DuAnMau.Tests\bin\Release\DuAnMau.Tests.dll"
